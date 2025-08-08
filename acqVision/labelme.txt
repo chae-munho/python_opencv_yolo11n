@@ -1,0 +1,7 @@
+1. pip install labelme
+2. labelme
+3. 라벨링 후
+4. pip install labelme2yolo
+5. labelme2yolo --json_dir dataset/train
+6. labelme2yolo --json_dir dataset/test
+7. labelme2yolo --json_dir dataset/val

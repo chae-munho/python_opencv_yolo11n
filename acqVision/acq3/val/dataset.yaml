@@ -1,0 +1,9 @@
+path: \\?\C:\Users\munho\STUDY_YOLO11\workspace\yolo\acq3\dataset\val\YOLODataset
+train: images/train
+val: images/val
+test:
+
+names:
+    0: acq2
+    1: acq3
+    2: acq4

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['glass']
+
+roboflow:
+  workspace: chaemunho
+  project: bulbdetection6
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/chaemunho/bulbdetection6/dataset/1
